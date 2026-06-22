@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+   <form onsubmit="fetchdata(event)">
+    <label>Number of Boxes</label><br>
+    <input type="number" id="count"><br>
+
+    <label>Width:</label><br>
+    <input type="number" id="width"><br>
+
+    <label>Height:</label><br>
+    <input type="number" id="height"><br>
+
+    <label>Background Colour:</label><br>
+    <input type="text" id="bgcolor"><br>
+
+    <label>Border Radius:</label><br>
+    <input type="number" id="radius"><br>
+
+    <label>Text:</label><br>
+    <input type="text" id="text"><br>
+
+    <label>Text colour:</label><br>
+    <input type="text" id="txtcolor"><br>
+
+    <label>Gap:</label><br>
+    <input type="number" id="gap"><br>
+
+    <button type="submit" id="submit">Generate</button>
+</form>
+
+     <h1>Output</h1>
+    <div id="output">U Will See Output Here</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
